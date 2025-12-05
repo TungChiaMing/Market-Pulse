@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "LINE Bot Tutorial"
+version = "0.1.0"
+description = "FastAPI Example for LINE Bot"
+authors = ["FawenYo <twsky020600@gmail.com>"]
+packages = [{ include = "project" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+fastapi = "^0.110"
+line-bot-sdk = "^1.19.0"
+python-dotenv = "^0.17.0"
+aiofiles = "^0.6.0"
+gunicorn = "^20.1.0"
+uvicorn = {version = "^0.30", extras = ["standard"]}
+jinja2 = "^3.1"
+psycopg-pool = "^3.2.6"
+psycopg = {version = "^3.1", extras = ["binary"]}
+pandas = "^2.3.3"
+
+
+[tool.poetry.group.dev.dependencies]
+black = ">=24.8.0"
+isort = ">=5.13.2"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
